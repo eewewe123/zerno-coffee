@@ -674,6 +674,7 @@ section[id] {
 .contact-row dd {
   margin: 2px 0 0;
   font-weight: 600;
+  min-height: 1.5em;
 }
 
 .contact-row a {
