@@ -641,7 +641,6 @@ section[id] {
 }
 
 .contact-card,
-.qr-card,
 .contact-form {
   background: var(--color-surface);
   border: 1px solid var(--color-border);
@@ -681,32 +680,6 @@ section[id] {
   color: var(--color-primary);
   text-decoration: underline;
   text-underline-offset: 3px;
-}
-
-.qr-card {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-}
-
-.qr-image {
-  width: 112px;
-  height: 112px;
-  flex-shrink: 0;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--color-border);
-  background: #ffffff;
-}
-
-.qr-info h3 {
-  margin: 0 0 6px;
-  font-size: 1.05rem;
-}
-
-.qr-info p {
-  margin: 0;
-  font-size: 0.9rem;
-  color: var(--color-text-muted);
 }
 
 .form-hint {
